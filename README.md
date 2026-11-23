@@ -1,5 +1,7 @@
 # AIRGRID
 
+<img width="524" height="534" alt="image" src="https://github.com/user-attachments/assets/53a0e548-f38f-4f72-81c2-adca977077e7" />
+
 **Campus Wi-Fi network intelligence: measure, map, diagnose and explain, using evidence instead of guesses.**
 
 **Version 1.0** · Owner and maintainer: [tej-1916](https://github.com/tej-1916) · College project · Version 1.0 prepared for submission on 17 November 2026
